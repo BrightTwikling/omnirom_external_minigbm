@@ -206,6 +206,7 @@ cc_library {
     ],
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
 
     export_include_dirs: ["."],
 }
@@ -226,6 +227,7 @@ rust_bindgen {
     shared_libs: ["libgbm"],
     host_supported: true,
     vendor_available: true,
+    recovery_available: true,
     product_available: true,
     apex_available: [
         "//apex_available:anyapex",
